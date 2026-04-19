@@ -1,0 +1,9 @@
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/main.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/edit_cache.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/rebuild_cache.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/list_install_components.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/install.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/install/local.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/install/strip.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/main_autogen_timestamp_deps.dir
+/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/main_autogen.dir

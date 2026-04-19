@@ -1,0 +1,20 @@
+{
+	"BUILD_DIR" : "/home/yoyo/QT/project_1/main/build/unknown-Debug/main_autogen",
+	"CMAKE_BINARY_DIR" : "/home/yoyo/QT/project_1/main/build/unknown-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/yoyo/QT/project_1/main/build/unknown-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/yoyo/QT/project_1",
+	"CMAKE_SOURCE_DIR" : "/home/yoyo/QT/project_1",
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/yoyo/QT/project_1/main/build/unknown-Debug/main_autogen/include",
+	"INPUTS" : [ "/home/yoyo/QT/project_1/a.jpg" ],
+	"LOCK_FILE" : "/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/main_autogen.dir/AutoRcc_resource_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "resource" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_resource.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/yoyo/QT/project_1/main/build/unknown-Debug/CMakeFiles/main_autogen.dir/AutoRcc_resource_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/yoyo/QT/project_1/resource.qrc",
+	"VERBOSITY" : 0
+}
